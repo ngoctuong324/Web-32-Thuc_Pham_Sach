@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fresh Mart - Sản phẩm</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+    <link rel="stylesheet" href="../../assets/css/product.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container">
+        <div class="header__logo">
+          <img src="../../assets/logo-1.png"" alt="Fresh Mart" />
+        </div>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="../home/index.html" class="nav__link">Trang chủ</a>
+            </li>
+            <li class="nav__item">
+              <a href="../home/index.html#gioi_thieu" class="nav__link"
+                >Giới thiệu</a
+              >
+            </li>
+            <li class="nav__item nav__item--dropdown">
+              <a href="#" class="nav__link"
+                >Sản phẩm <i class="fa-solid fa-chevron-down"></i
+              ></a>
+              <ul class="nav__dropdown">
+                <li><a href="#vegetables">Rau củ quả</a></li>
+                <li><a href="#meat">Thịt tươi sống</a></li>
+                <li><a href="#dry">Thực phẩm khô</a></li>
+                <li><a href="#fruit">Trái cây</a></li>
+                <li><a href="#eggs">Trứng và bơ</a></li>
+                <li><a href="#drinks">Đồ uống</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a href="#" class="nav__link">Tin tức</a></li>
+            <li class="nav__item">
+              <a href="../home/index.html#hotline" class="nav__link">Liên hệ</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <div class="search">
+            <input
+              type="text"
+              class="search__input"
+              placeholder="Tìm kiếm..."
+            />
+            <button class="search__btn" aria-label="Tìm">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <ul class="search__suggestions"></ul>
+          </div>
+          <div class="icons">
+            <a href="#" class="icons__item icons__cart" title="Giỏ hàng">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="icons__badge">0</span>
+            </a>
+            <a
+              href="../login/login.html"
+              target="_parent"
+              class="icons__item"
+              title="Đăng nhập"
+            >
+              <i class="fa-regular fa-user"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="vegetables" class="category-block">
+        <div class="category-block__header">
+          <i class="fa-solid fa-leaf category-block__icon"></i>
+          <h2 class="category-block__title">Rau củ quả</h2>
+        </div>
+        <div class="category-block__list">
+          <article class="p-card">
+            <img
+              src="../../assets/images/ca-chua.jpg"
+              class="p-card__img"
+              alt="Cà Chua Hữu Cơ"
+            />
+            <h3 class="p-card__name">Cà Chua Hữu Cơ</h3>
+            <p class="p-card__price">45,000đ / 500g</p>
+            <button class="p-card__btn">Add to Cart</button>
+          </article>
+          <article class="p-card">
+            <img
+              src="../../assets/images/dua_leo.jpg"
+              class="p-card__img"
+              alt="Dưa Leo Tươi Sạch"
+            />
+            <h3 class="p-card__name">Dưa Leo Tươi Sạch</h3>
+            <p class="p-card__price">35,000đ / 500g</p>
+            <button class="p-card__btn">Add to Cart</button>
+          </article>
+          <article class="p-card">
+            <img
+              src="../../assets/images/cai-thao.jpg"
+              class="p-card__img"
+              alt="Cải Thảo Hữu Cơ"
+            />
+            <h3 class="p-card__name">Cải Thảo Hữu Cơ</h3>
+            <p class="p-card__price">40,000đ / 500g</p>
+            <button class="p-card__btn">Add to Cart</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" style="background: #33a667; padding-bottom: 0">
+      <div class="container footer__container">
+        <div class="footer__section footer__about">
+          <img
+            src="../../assets/logo-1.png"
+            alt="Fresh Mart"
+            class="footer__logo"
+          />
+          <p class="footer__text">
+            Fresh Mart cung cấp thực phẩm sạch, tươi ngon và hữu cơ, đảm bảo sức
+            khỏe cho bạn và gia đình.
+          </p>
+        </div>
+
+        <div class="footer__section footer__links">
+          <h3 class="footer__title">Liên kết nhanh</h3>
+          <ul class="footer__list">
+            <li><a href="#" class="footer__link">Trang chủ</a></li>
+            <li>
+              <a href="../home/index.html#gioi-thieu" class="footer__link"
+                >Giới thiệu</a
+              >
+            </li>
+            <li>
+              <a href="../home/index.html#vegetables" class="footer__link"
+                >Rau củ quả</a
+              >
+            </li>
+            <li>
+              <a href="../home/index.html#meat" class="footer__link"
+                >Thịt tươi sống</a
+              >
+            </li>
+            <li>
+              <a href="../home/index.html#dry" class="footer__link"
+                >Thực phẩm khô</a
+              >
+            </li>
+            <li>
+              <a href="../home/index.html#fruit" class="footer__link"
+                >Trái cây</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div id="hotline" class="footer__section footer__contact">
+          <h3 class="footer__title">Liên hệ</h3>
+          <p class="footer__text">
+            <i class="fa-solid fa-location-dot"></i> 26/73 Trần Quý Khoáng
+          </p>
+          <p class="footer__text">
+            <i class="fa-solid fa-phone"></i> 0399 030 204
+          </p>
+          <p class="footer__text">
+            <i class="fa-solid fa-envelope"></i> 22t1020505@husc.edu.vn
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="footer__social"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" class="footer__social"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="#" class="footer__social"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../../assets/js/script.js"></script>
+  </body>
+</html>

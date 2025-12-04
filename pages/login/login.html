@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Đăng Nhập</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../../assets/css/login.css" />
+  </head>
+  <body>
+    <main class="login-page">
+      <div class="login-container">
+        <div class="login-image">
+          <div class="user-image-circle">
+            <img src="../../assets/logo-1.png" alt="User Avatar" />
+          </div>
+        </div>
+        <div class="login-form-wrapper">
+          <h2 class="login-title">Login</h2>
+          <form
+            action="../../pages/home/index.html"
+            method="get"
+            class="login-form"
+          >
+            <div class="input-group">
+              <input type="text" placeholder="Tài khoản" required />
+              <i class="fa-regular fa-user input-icon"></i>
+            </div>
+
+            <div class="input-group">
+              <input type="password" placeholder="Mật khẩu" required />
+              <i class="fa-solid fa-lock input-icon"></i>
+            </div>
+
+            <button type="submit" class="login-button">Login</button>
+            <div class="form-links">
+              <a href="#">Forgot Username / Password?</a>
+              <a href="../register/register.html">Register</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
